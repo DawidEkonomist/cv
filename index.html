@@ -1,0 +1,287 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Dawid Stępniewski: CV</title>
+<meta name="description" content="Dawid Stępniewski: strony internetowe, czaty AI, automatyzacje i analiza danych. Projekty z linkami do działających stron.">
+<meta property="og:title" content="Dawid Stępniewski: CV">
+<meta property="og:description" content="Strony internetowe, czaty AI, automatyzacje i analiza danych. Projekty z linkami do działających stron.">
+<meta property="og:type" content="profile">
+<meta property="og:url" content="https://dawidekonomist.github.io/cv/">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 32 32%27%3E%3Crect width=%2732%27 height=%2732%27 rx=%276%27 fill=%27%2307130F%27/%3E%3Cpath d=%27M7 10l6 6-6 6%27 stroke=%27%234DFFB4%27 stroke-width=%273%27 fill=%27none%27/%3E%3Crect x=%2716%27 y=%2720%27 width=%279%27 height=%273%27 fill=%27%234DFFB4%27/%3E%3C/svg%3E">
+<meta name="theme-color" content="#07130F">
+<link rel="preload" href="fonty/syne-latin-17.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonty/jetbrains-mono-latin-15.woff2" as="font" type="font/woff2" crossorigin>
+<style>
+@font-face{font-family:'Syne';font-weight:400 800;font-display:swap;src:url(fonty/syne-latin-ext-16.woff2) format('woff2');unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF}
+@font-face{font-family:'Syne';font-weight:400 800;font-display:swap;src:url(fonty/syne-latin-17.woff2) format('woff2');unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+@font-face{font-family:'JetBrains Mono';font-weight:400 700;font-display:swap;src:url(fonty/jetbrains-mono-latin-ext-14.woff2) format('woff2');unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF}
+@font-face{font-family:'JetBrains Mono';font-weight:400 700;font-display:swap;src:url(fonty/jetbrains-mono-latin-15.woff2) format('woff2');unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+
+/* kolory z banera na profilu GitHub (baner-terminal.svg) */
+:root{
+  --tlo:#07130F;
+  --panel:#0B1E17;
+  --linia:#1E4A3A;
+  --tekst:#DDF5EC;
+  --jasny:#E6FFF5;
+  --cichy:#9FC4B6;
+  --mieta:#4DFFB4;
+  --niebo:#5CD6FF;
+}
+*,*::before,*::after{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--tlo);color:var(--tekst);font:400 15px/1.7 'JetBrains Mono',ui-monospace,Consolas,monospace}
+a{color:var(--mieta);text-decoration:underline;text-decoration-color:rgba(77,255,180,.35);text-underline-offset:3px}
+a:hover{text-decoration-color:var(--mieta)}
+:focus-visible{outline:2px solid var(--niebo);outline-offset:3px;border-radius:2px}
+h1,h2,h3{font-family:'Syne',sans-serif;color:var(--jasny);margin:0}
+p{margin:0 0 .9em}
+ul{margin:0;padding:0;list-style:none}
+
+.strona{max-width:1120px;margin:0 auto;padding:clamp(28px,6vw,72px) clamp(20px,5vw,48px) 56px}
+
+/* nagłówek: terminal pisze whoami, potem imię */
+.naglowek{padding-bottom:clamp(28px,5vw,48px);border-bottom:1px solid var(--linia);margin-bottom:clamp(32px,5vw,52px)}
+.prompt{margin:0 0 14px;color:var(--cichy);font-size:15px;white-space:nowrap}
+.ps{color:var(--mieta)}
+.cmd{display:inline-block;overflow:hidden;vertical-align:bottom;width:6ch;color:var(--jasny)}
+.kursor{display:inline-block;width:.6em;height:1.15em;margin-left:4px;vertical-align:-.2em;background:var(--mieta)}
+h1{font-weight:800;font-size:clamp(1.75rem,9vw,5.6rem);line-height:.98;letter-spacing:-.025em}
+.rola{max-width:62ch;margin:22px 0 26px;font-size:16px;color:var(--tekst)}
+.kontakt{display:flex;flex-wrap:wrap;gap:10px 26px;align-items:center}
+.kontakt a{font-weight:500;overflow-wrap:anywhere}
+.druk{font:inherit;font-weight:500;color:var(--tlo);background:var(--mieta);border:0;border-radius:4px;padding:8px 16px;cursor:pointer}
+.druk:hover{background:var(--jasny)}
+
+@media (prefers-reduced-motion:no-preference){
+  .cmd{animation:pisz .7s steps(6) .35s both}
+  .kursor{animation:mrugaj 1.06s steps(1) infinite}
+  h1{animation:pokaz .5s ease-out 1.15s both}
+  @keyframes pisz{from{width:0}to{width:6ch}}
+  @keyframes mrugaj{50%{opacity:0}}
+  @keyframes pokaz{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}
+}
+
+/* układ: wąska kolumna z faktami, szeroka z pracą */
+.uklad{display:grid;gap:44px}
+@media (min-width:900px){
+  .uklad{grid-template-columns:16.5rem 1fr;gap:64px}
+  .fakty{grid-column:1;grid-row:1}
+  .praca{grid-column:2;grid-row:1}
+}
+section+section{margin-top:44px}
+h2{font-weight:700;font-size:1.45rem;line-height:1.2;margin-bottom:16px}
+.praca>section>p{max-width:68ch}
+
+/* doświadczenie */
+.stanowisko h3{font-size:1.1rem;font-weight:700;line-height:1.3}
+.kiedy{color:var(--cichy);margin:2px 0 10px}
+
+/* projekty: lista, nie karty */
+.grupa{color:var(--cichy);font-size:14px;margin:26px 0 4px}
+.grupa:first-of-type{margin-top:0}
+.projekt{padding:16px 0;border-top:1px solid var(--linia)}
+.projekt h3{font-size:1.08rem;font-weight:700;line-height:1.35;margin-bottom:4px}
+.projekt p{margin:0 0 6px;max-width:66ch}
+.tech{color:var(--cichy);font-size:13.5px}
+.linki{display:flex;flex-wrap:wrap;gap:4px 20px;font-size:14px;margin-top:4px}
+.fikcja{color:var(--cichy);font-size:13px}
+
+/* kolumna faktów */
+.fakty h2{font-size:1.15rem;margin-bottom:10px}
+.fakty section+section{margin-top:34px}
+.fakty li{padding:3px 0}
+.umiej dt{color:var(--jasny);font-weight:500;margin-top:12px}
+.umiej dt:first-child{margin-top:0}
+.umiej dd{margin:2px 0 0;color:var(--tekst)}
+.kurs{padding:8px 0!important;border-top:1px solid var(--linia)}
+.kurs:first-child{border-top:0;padding-top:0!important}
+.kurs b{display:block;font-weight:500;color:var(--jasny)}
+.kurs span{color:var(--cichy);font-size:13.5px}
+.jak li{padding-left:1.2em;text-indent:-1.2em}
+.jak li::before{content:"> ";color:var(--mieta)}
+
+.stopka{margin-top:56px;padding-top:20px;border-top:1px solid var(--linia);color:var(--cichy);font-size:13px}
+
+/* wydruk i PDF: jasne tło, bez animacji */
+@page{size:A4;margin:14mm 14mm 12mm}
+@media print{
+  :root{--tlo:#fff;--tekst:#111;--jasny:#000;--cichy:#444;--mieta:#0a5c3c;--linia:#ccc}
+  body{background:#fff;color:#111;font-size:9pt;line-height:1.45}
+  .strona{max-width:none;padding:0}
+  h1,h2,h3,.cmd,.umiej dt,.kurs b{color:#000}
+  a{color:#0a5c3c;text-decoration:none}
+  .prompt,.kiedy,.grupa,.tech,.fikcja,.kurs span,.stopka{color:#444}
+  .ps{color:#0a5c3c}
+  .kursor,.druk{display:none}
+  h1{font-size:28pt;animation:none}
+  .cmd{animation:none;width:6ch}
+  .naglowek{padding-bottom:12pt;margin-bottom:14pt;border-color:#bbb}
+  .rola{margin:8pt 0 10pt;font-size:10.5pt}
+  .uklad{grid-template-columns:44mm 1fr;gap:9mm}
+  .fakty{grid-column:1;grid-row:1}
+  .praca{grid-column:2;grid-row:1}
+  section+section{margin-top:14pt}
+  .fakty section+section{margin-top:12pt}
+  h2{font-size:13pt;margin-bottom:6pt}
+  .fakty h2{font-size:11pt}
+  .projekt{padding:5pt 0;border-color:#ccc;break-inside:avoid}
+  .projekt p{margin-bottom:3pt}
+  .tech,.linki,.fikcja,.kurs span{font-size:8.5pt}
+  p{margin-bottom:6pt}
+  .kurs{border-color:#ccc}
+  .grupa{margin-top:10pt}
+  .stopka{margin-top:14pt;border-color:#ccc}
+}
+</style>
+</head>
+<body>
+<div class="strona">
+
+<header class="naglowek">
+  <p class="prompt" aria-hidden="true"><span class="ps">dawid@symfonis:~$</span> <span class="cmd">whoami</span><span class="kursor"></span></p>
+  <h1>Dawid Stępniewski</h1>
+  <p class="rola">Robię strony internetowe, czaty AI i&nbsp;automatyzacje, a&nbsp;do tego raporty z&nbsp;danych. Pracuję jako freelancer pod marką Symfonis. Szukam zleceń i&nbsp;jestem otwarty na pracę na etacie albo staż w&nbsp;IT.</p>
+  <div class="kontakt">
+    <a href="https://symfonis.pl">symfonis.pl</a>
+    <a href="https://www.linkedin.com/in/dawidstepniewski">linkedin.com/in/dawidstepniewski</a>
+    <a href="https://github.com/DawidEkonomist">github.com/DawidEkonomist</a>
+    <button class="druk" type="button" onclick="window.print()">Zapisz jako PDF</button>
+  </div>
+</header>
+
+<div class="uklad">
+
+<main class="praca">
+
+  <section aria-labelledby="h-omnie">
+    <h2 id="h-omnie">O mnie</h2>
+    <p>Robię strony, które dają coś więcej niż zdjęcie i&nbsp;formularz: film na przewijanie, produkt w&nbsp;3D albo czat, który odpowiada klientom i&nbsp;liczy wycenę. Robię też automatyzacje. Formularz trafia do arkusza i&nbsp;kalendarza, a&nbsp;na koniec dnia przychodzi podsumowanie na maila.</p>
+    <p>Lubię dane. Robię raporty w&nbsp;Power BI i&nbsp;Excelu, a&nbsp;liczby sprawdzam zapytaniami SQL. Uczę się w&nbsp;technikum informatycznym, w&nbsp;trakcie mam PCAP (Python) i&nbsp;CFA Investment Foundations.</p>
+  </section>
+
+  <section aria-labelledby="h-dosw">
+    <h2 id="h-dosw">Doświadczenie</h2>
+    <div class="stanowisko">
+      <h3>Freelancer: strony, czaty AI i&nbsp;automatyzacje</h3>
+      <p class="kiedy">Symfonis, samozatrudnienie · od września 2026 · zdalnie</p>
+      <p>Strony internetowe z&nbsp;filmem na przewijanie, 3D i&nbsp;rezerwacjami. Czaty AI z&nbsp;wyceną i&nbsp;płatnością BLIK. Automatyzacje, w&nbsp;których formularz trafia do arkusza, a&nbsp;podsumowanie na maila. Projekty pokazowe i&nbsp;działający czat są na <a href="https://symfonis.pl">symfonis.pl</a>.</p>
+    </div>
+  </section>
+
+  <section aria-labelledby="h-proj">
+    <h2 id="h-proj">Projekty</h2>
+
+    <h3 class="grupa">Strony internetowe</h3>
+    <ul>
+      <li class="projekt">
+        <h3>Strona firmy przemysłowej: hale stalowe</h3>
+        <p>Przy przewijaniu hala powstaje od fundamentów do gotowego budynku. Strona ma wersję polską i&nbsp;angielską, zgody na ciasteczka, panel do zmiany tekstów i&nbsp;formularz wyceny w&nbsp;3 krokach.</p>
+        <p class="tech">canvas, GSAP ScrollTrigger, PL / EN, dostępność</p>
+        <div class="linki"><a href="https://symfonis.pl/realizacje/przemysl/">Zobacz stronę</a><a href="https://github.com/DawidEkonomist/strona-przemyslowa-b2b">Kod na GitHubie</a></div>
+        <p class="fikcja">Projekt pokazowy, firma jest fikcyjna.</p>
+      </li>
+      <li class="projekt">
+        <h3>Hotel, który ogląda się jak film</h3>
+        <p>181 klatek filmu z&nbsp;AI rysowanych na canvas w&nbsp;rytm przewijania. Działa tak samo płynnie na ekranach 60 i&nbsp;120 Hz.</p>
+        <p class="tech">canvas, JavaScript, film z&nbsp;AI</p>
+        <div class="linki"><a href="https://symfonis.pl/realizacje/hotel/">Zobacz stronę</a><a href="https://github.com/DawidEkonomist/symfonis-fragmenty/blob/main/film-scroll/film.js">Fragment kodu</a></div>
+      </li>
+      <li class="projekt">
+        <h3>Czat, który rozumie literówki i&nbsp;liczy wycenę</h3>
+        <p>Czat na symfonis.pl zna 58 tematów. Pytanie „ile kosztóje strona” trafia do dobrej odpowiedzi. Wszystko liczy przeglądarka, bez wysyłania pytań na serwer.</p>
+        <p class="tech">JavaScript, dopasowanie tekstu</p>
+        <div class="linki"><a href="https://symfonis.pl">Wypróbuj na symfonis.pl</a><a href="https://github.com/DawidEkonomist/symfonis-fragmenty/blob/main/literowki/dopasuj.js">Fragment kodu</a></div>
+      </li>
+      <li class="projekt">
+        <h3>Kwiaciarnia z&nbsp;bukietem w&nbsp;3D</h3>
+        <p>Bukiet obracasz palcem. Papier, wstążka i&nbsp;rozmiar zmieniają się od razu razem z&nbsp;ceną.</p>
+        <p class="tech">three.js, JavaScript</p>
+        <div class="linki"><a href="https://symfonis.pl/realizacje/kwiaciarnia/">Zobacz stronę</a></div>
+      </li>
+      <li class="projekt">
+        <h3>Salon aut z&nbsp;pokazem 360°</h3>
+        <p>12 aut, każde obracasz myszką. Modele przygotowane w&nbsp;Blenderze.</p>
+        <p class="tech">Blender, JavaScript</p>
+        <div class="linki"><a href="https://symfonis.pl/realizacje/salon/">Zobacz stronę</a></div>
+      </li>
+    </ul>
+
+    <h3 class="grupa">Dane i&nbsp;analiza</h3>
+    <ul>
+      <li class="projekt">
+        <h3>Raport Power BI dla sieci piekarni</h3>
+        <p>8 punktów i&nbsp;24 miesiące danych. Pięć stron dla właściciela: wynik, ranking punktów, koszty a&nbsp;plan, zaległe faktury, gotówka na 14 dni do przodu. Liczby z&nbsp;Power BI zgadzają się z&nbsp;wynikami SQL co do grosza.</p>
+        <p class="tech">Power BI, DAX, SQL, Python</p>
+        <div class="linki"><a href="https://github.com/DawidEkonomist/ziarenko-power-bi">Repo z&nbsp;plikiem .pbix i&nbsp;PDF</a></div>
+        <p class="fikcja">Projekt pokazowy, firma jest fikcyjna.</p>
+      </li>
+      <li class="projekt">
+        <h3>Panel analityka finansowego</h3>
+        <p>Dane 50 firm z&nbsp;10 branż z&nbsp;18 miesięcy. Python przygotowuje dane, SQL je łączy, a&nbsp;Excel liczy 3034 formułami. 15 reguł daje 223 rekomendacje.</p>
+        <p class="tech">Python, SQL, Excel</p>
+        <div class="linki"><a href="https://github.com/DawidEkonomist/investment-portfolio-dashboard">Repo</a></div>
+      </li>
+      <li class="projekt">
+        <h3>Inflacja a&nbsp;płace w&nbsp;Polsce 2015–2025</h3>
+        <p>Porównanie inflacji ze średnim wynagrodzeniem i&nbsp;realny wzrost płac rok po roku. W&nbsp;2022 płace realnie spadły o&nbsp;2,04%, w&nbsp;2024 wzrosły o&nbsp;10,37%.</p>
+        <p class="tech">Python, wykres SVG</p>
+        <div class="linki"><a href="https://github.com/DawidEkonomist/analiza-inflacji-polska">Repo</a></div>
+      </li>
+    </ul>
+  </section>
+
+</main>
+
+<aside class="fakty" aria-label="Umiejętności, kursy i wykształcenie">
+
+  <section aria-labelledby="h-umiej">
+    <h2 id="h-umiej">Umiejętności</h2>
+    <dl class="umiej">
+      <dt>Strony i&nbsp;3D</dt>
+      <dd>HTML, CSS, JavaScript, GSAP, Three.js, Blender, PHP, płatności Stripe</dd>
+      <dt>AI i&nbsp;automatyzacje</dt>
+      <dd>czaty AI, asystenci AI (Claude), zdjęcia i&nbsp;filmy z&nbsp;AI, Node.js, Python, Figma</dd>
+      <dt>Dane</dt>
+      <dd>Power BI (DAX), SQL, Excel, Python, podstawy księgowości</dd>
+    </dl>
+  </section>
+
+  <section aria-labelledby="h-kursy">
+    <h2 id="h-kursy">Kursy</h2>
+    <ul>
+      <li class="kurs"><b>PCAP: Certified Associate Python Programmer</b><span>Python Institute · w&nbsp;trakcie</span></li>
+      <li class="kurs"><b>CFA Investment Foundations</b><span>CFA Institute · w&nbsp;trakcie</span></li>
+      <li class="kurs"><b>Asystent księgowości</b><span>kik.pl · ukończony</span></li>
+      <li class="kurs"><b>AI, Excel, bazy danych i&nbsp;SQL</b><span>techniczni.pro · ukończone</span></li>
+    </ul>
+  </section>
+
+  <section aria-labelledby="h-szkola">
+    <h2 id="h-szkola">Wykształcenie</h2>
+    <p>Technikum informatyczne, w&nbsp;trakcie nauki.</p>
+  </section>
+
+  <section aria-labelledby="h-jak">
+    <h2 id="h-jak">Jak pracuję</h2>
+    <ul class="jak">
+      <li>Najpierw rozmowa albo brief, potem wycena i&nbsp;termin na piśmie.</li>
+      <li>Pierwsza wersja zwykle w&nbsp;3 dni robocze.</li>
+      <li>Przed oddaniem sprawdzam stronę na komputerze i&nbsp;telefonie.</li>
+      <li>Na wiadomości odpowiadam w&nbsp;ciągu dnia.</li>
+    </ul>
+  </section>
+
+</aside>
+
+</div>
+
+<footer class="stopka">
+  <p>Najprościej napisać na LinkedIn albo przez formularz na <a href="https://symfonis.pl">symfonis.pl</a>. Stan na grudzień&nbsp;2026.</p>
+</footer>
+
+</div>
+</body>
+</html>
