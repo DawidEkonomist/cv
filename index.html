@@ -106,10 +106,10 @@ h2{font-weight:700;font-size:1.45rem;line-height:1.2;margin-bottom:16px}
 .stopka{margin-top:56px;padding-top:20px;border-top:1px solid var(--linia);color:var(--cichy);font-size:13px}
 
 /* wydruk i PDF: jasne tło, bez animacji */
-@page{size:A4;margin:14mm 14mm 12mm}
+@page{size:A4;margin:12mm 13mm 10mm}
 @media print{
   :root{--tlo:#fff;--tekst:#111;--jasny:#000;--cichy:#444;--mieta:#0a5c3c;--linia:#ccc}
-  body{background:#fff;color:#111;font-size:9pt;line-height:1.45}
+  body{background:#fff;color:#111;font-size:9pt;line-height:1.38}
   .strona{max-width:none;padding:0}
   h1,h2,h3,.cmd,.umiej dt,.kurs b{color:#000}
   a{color:#0a5c3c;text-decoration:none}
@@ -127,7 +127,7 @@ h2{font-weight:700;font-size:1.45rem;line-height:1.2;margin-bottom:16px}
   .fakty section+section{margin-top:12pt}
   h2{font-size:13pt;margin-bottom:6pt}
   .fakty h2{font-size:11pt}
-  .projekt{padding:5pt 0;border-color:#ccc;break-inside:avoid}
+  .projekt{padding:4pt 0;border-color:#ccc;break-inside:avoid}
   .projekt p{margin-bottom:3pt}
   .tech,.linki,.fikcja,.kurs span{font-size:8.5pt}
   p{margin-bottom:6pt}
@@ -206,6 +206,17 @@ h2{font-weight:700;font-size:1.45rem;line-height:1.2;margin-bottom:16px}
         <p>12 aut, każde obracasz myszką. Modele przygotowane w&nbsp;Blenderze.</p>
         <p class="tech">Blender, JavaScript</p>
         <div class="linki"><a href="https://symfonis.pl/realizacje/salon/">Zobacz stronę</a></div>
+      </li>
+    </ul>
+
+    <h3 class="grupa">Logo i&nbsp;identyfikacja</h3>
+    <ul>
+      <li class="projekt">
+        <h3>Logo dla 6 marek: SVG, 3D i&nbsp;wizualizacje</h3>
+        <p>Hotel, salon aut, kwiaciarnia, napoje, hale stalowe i&nbsp;architekt. Każda marka ma znak, logotyp, kolory, wersję 3D i&nbsp;zdjęcie logo w&nbsp;użyciu: na szyldzie, puszce, kasku albo wizytówce.</p>
+        <p class="tech">Recraft (wektor), GPT Image, SVG, HTML i&nbsp;CSS</p>
+        <div class="linki"><a href="https://dawidekonomist.github.io/logo-identyfikacja/">Zobacz galerię</a><a href="https://github.com/DawidEkonomist/logo-identyfikacja">Pliki na GitHubie</a></div>
+        <p class="fikcja">Projekt pokazowy, marki są fikcyjne.</p>
       </li>
     </ul>
 
